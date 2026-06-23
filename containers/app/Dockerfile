@@ -1,5 +1,5 @@
 ARG CASEFORGE_BUILD_VERSION=dev
-FROM node:25.9-trixie-slim AS frontend-builder
+FROM node:26.3.1-trixie-slim AS frontend-builder
 
 WORKDIR /app
 
